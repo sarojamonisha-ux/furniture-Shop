@@ -1,0 +1,65 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+header {
+    background-color: #5D4037;
+    color: white;
+    padding:10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+
+  }
+  
+  .logo  img{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    
+
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+.sectionlight{
+  background-image: url(./motor.jpg);
+  background-size: cover;
+  height: 600px;
+  width: 100%;
+}
+.sectionlight h2{
+  color: white;
+}
+.sectionlight p{
+  color: white;
+}
+footer{
+  height: 50px;
+  width: 100%;
+  border: 1px solid;
+}
+footer p{
+  background-color: #5D4037;
+  text-align: center;
+  color: white;
+  height: 50px;
+  margin-top: 0%;
+}
+
+
+
+
+ 
+ 

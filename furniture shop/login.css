@@ -1,0 +1,104 @@
+
+  /* Header */
+  header {
+    background-color: #5D4037;
+    color: white;
+    padding:30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+
+  }
+  
+  .logo  img{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    
+
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+h1{
+    text-align: center;
+    color: rgb(110, 63, 154);
+}
+h1 span{
+    color: rgb(158, 35, 35);
+}
+h1:hover{
+    color: aqua;
+}
+.login{
+    height: 400px;
+    width: 350px;
+    border: 1px solid;
+    position: absolute;
+    left: 38%;
+    top: 30%;
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px 4px;
+    position: relative;
+}
+.p1{
+    position: absolute;
+    left: 20px;
+    top: 15%;
+    font-size: 30px;
+}
+.p2{
+     position: absolute;
+    left: 20px;
+    top: 35%;
+    font-size: 30px;
+}
+.p3{
+     position: absolute;
+    left: 20px;
+    top: 55%;
+    font-size: 30px;
+}
+.login a{
+    color: black;
+    height: 40px;
+    width: 100px;
+    border: 1px solid;
+    /* border-radius: 20px; */
+    align-items: center;
+    font-size: 25px;
+    position: absolute;
+    left: 40%;
+    top: 80%;
+    background-color: rgb(19, 19, 101);
+    color: white;
+    transition: .5s;
+}
+.login a:hover{
+    background-color: rgb(36, 91, 30);
+    transform: rotate(360deg);
+}
+footer{
+    height: 50px;
+    width: 100%;
+    border: 1px solid;
+    margin-top: 7%;
+}
+footer p{
+    background-color: #5D4037;
+    text-align: center;
+    color: white;
+    height: 50px;
+    margin-top: 0%;
+}
